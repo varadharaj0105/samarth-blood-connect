@@ -13,6 +13,10 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ["Inter", "system-ui", "sans-serif"],
+        heading: ["Poppins", "system-ui", "sans-serif"],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -22,6 +26,16 @@ export default {
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
+          hover: "hsl(var(--primary-hover))",
+        },
+        "blood-red": {
+          DEFAULT: "hsl(var(--blood-red))",
+          dark: "hsl(var(--blood-red-dark))",
+          light: "hsl(var(--blood-red-light))",
+        },
+        "warm-gray": {
+          DEFAULT: "hsl(var(--warm-gray))",
+          light: "hsl(var(--warm-gray-light))",
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
